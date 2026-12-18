@@ -1,10 +1,13 @@
 ![Logo](img/ergos--02.png)
 
 # Workshop: Measuring Spatial Accessibility to Health Services for Public Policy Design
+## About ERGOSTATS
+
+The [Centro de Investigación Estadística ERGOSTATS](https://www.linkedin.com/in/centro-de-investigaci%C3%B3n-estad%C3%ADstica-ergostats-b4401b282/) is a space for promoting and implementing modern teaching practices and statistical data management.
 
 ## About the Workshop
 
-This workshop was presented ass part of the World Congress of the Regional Science Association International (RSAI 2026), which addressed territorial dynamics and Ecuador's most pressing urban challenges.
+This workshop was presented as part of the [15th World Conference of the Regional Science Association International (RSAI 2026)](https://www.regionalscience.org/2026RSAIcongress/index.html), which addressed territorial dynamics and urban challenges.
 
 This repository contains the code and data used as the basis for the final workshop material, which was adapted and presented in the workshop in the file [`taller_accesibilidad_estudiantes_def.qmd`](./quarto/taller_accesibilidad_estudiantes_def.qmd). The workshop focuses on assesing the spatial accessibility to primary health care facilities across the province of Pichincha, Ecuador, under different traffic scenarios. 
 
@@ -12,7 +15,7 @@ The analysis estimates accessibility indices for each census sector (geographica
 
 ## Objetives
 
-The main goal of this workshop is to introduce students to the implementation of spatial accessibility analysis using GIS tools in R. 
+The main goal of this workshop is to introduce students to the implementation of spatial accessibility analysis using R. 
 
 By the end of the workshop, students will learn how to:
 
