@@ -3,7 +3,7 @@
 # Workshop: Measuring Spatial Accessibility to Health Services for Public Policy Design
 ## About ERGOSTATS
 
-The [Centro de Investigación Estadística ERGOSTATS](https://www.linkedin.com/in/centro-de-investigaci%C3%B3n-estad%C3%ADstica-ergostats-b4401b282/) is a space for promoting and implementing modern teaching practices and statistical data management.
+The [Centro de Investigación Estadística ERGOSTATS](https://www.linkedin.com/in/centro-de-investigaci%C3%B3n-estad%C3%ADstica-ergostats-b4401b282/) is an Ecuadorian organization for promoting and implementing modern teaching practices and statistical data management.
 
 ## About the Workshop
 
